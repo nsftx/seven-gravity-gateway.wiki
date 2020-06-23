@@ -1,7 +1,3 @@
-# 1. About
-
-This documentation explains usage and concept behind Gravity Gateway(in further text GG). This document is intended for developers who want to integrate web apps through iframe.
-
 # 2. Introduction
 
 GG is component which serves for communication between parent frame and iframe. It also handles automatic iframe resize of width and height. GG provides next set of features which will be discussed later in document:
